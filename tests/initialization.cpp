@@ -12,7 +12,6 @@
 #include <containers/LockFreeStack.hpp>
 #include <containers/LockFreeQueue.hpp>
 #include <containers/SPSCRingBuffer.hpp>
-#include <containers/MPMCRingBuffer.hpp>
 
 #include <thread/ThreadGroup.hpp>
 #include <thread/Backoff.hpp>
