@@ -23,3 +23,10 @@ if(CONCURRENCYXX_BUILD_TESTS)
     enable_testing()
     add_subdirectory(tests)
 endif()
+
+option(CONCURRENCYXX_BUILD_SANITIZERS "Build sanitizer tests" OFF)
+
+if(CONCURRENCYXX_BUILD_SANITIZERS)
+    enable_testing()
+    add_subdirectory(sanitizers)
+endif()
